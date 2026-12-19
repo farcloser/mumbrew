@@ -1,0 +1,9 @@
+description: "A simple auto-updater for Homebrew on macOS: a nightly service that upgrades everything that is not pinned"
+topics:
+  - automation
+  - desktop
+  - homebrew
+  - macos
+  - service
+  - shell-script
+  - updater
